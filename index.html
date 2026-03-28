@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Netflix Style Landing Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body class="bg-black text-white font-sans">
+
+<!-- Navbar -->
+<header class="flex justify-between items-center px-10 py-5">
+  <h1 class="text-3xl font-bold text-red-600">NETFLIX</h1>
+  <button class="bg-red-600 px-4 py-2 rounded">Sign In</button>
+</header>
+
+<!-- Hero Section -->
+<section class="h-screen flex flex-col justify-center items-center text-center px-5 bg-[url('https://images.unsplash.com/photo-1606813907291-d86efa9b94db')] bg-cover bg-center">
+  <div class="bg-black/70 p-10 rounded-xl">
+    <h1 class="text-5xl font-bold mb-5 hero-title">Unlimited movies, TV shows and more.</h1>
+    <p class="mb-5 text-lg hero-sub">Watch anywhere. Cancel anytime.</p>
+    <button class="bg-red-600 px-6 py-3 rounded text-lg hero-btn">Get Started</button>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-20 px-10 grid md:grid-cols-2 gap-10 items-center">
+  <div class="feature-text">
+    <h2 class="text-4xl font-bold mb-4">Enjoy on your TV</h2>
+    <p>Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1581905764498-3f8f1c6a54f7" class="rounded-xl feature-img">
+</section>
+
+<section class="py-20 px-10 grid md:grid-cols-2 gap-10 items-center">
+  <img src="https://images.unsplash.com/photo-1581090700227-1e8d9b4c8b2c" class="rounded-xl feature-img">
+  <div class="feature-text">
+    <h2 class="text-4xl font-bold mb-4">Download your shows</h2>
+    <p>Save your favorites easily and always have something to watch.</p>
+  </div>
+</section>
+
+<!-- Contact Form -->
+<section class="py-20 px-5 bg-gray-900 text-center">
+  <h2 class="text-4xl font-bold mb-10">Contact Us</h2>
+
+  <form action="https://formsubmit.co/archuknt2001@gmail.com" method="POST" class="max-w-md mx-auto space-y-5">
+
+    <input type="text" name="name" placeholder="Your Name" required 
+      class="w-full p-3 rounded bg-black border border-gray-600">
+
+    <input type="email" name="email" placeholder="Your Email" required 
+      class="w-full p-3 rounded bg-black border border-gray-600">
+
+    <input type="tel" name="phone" placeholder="Phone Number" required 
+      class="w-full p-3 rounded bg-black border border-gray-600">
+
+    <button type="submit" 
+      class="w-full bg-red-600 py-3 rounded text-lg hover:bg-red-700">
+      Send
+    </button>
+
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-10 text-gray-500">
+  © 2026 Netflix Clone | Built with Tailwind & GSAP
+</footer>
+
+<!-- GSAP Animations -->
+<script>
+  gsap.from(".hero-title", {
+    opacity: 0,
+    y: -50,
+    duration: 1
+  });
+
+  gsap.from(".hero-sub", {
+    opacity: 0,
+    y: 50,
+    duration: 1,
+    delay: 0.5
+  });
+
+  gsap.from(".hero-btn", {
+    opacity: 0,
+    scale: 0.8,
+    duration: 1,
+    delay: 1
+  });
+
+  gsap.from(".feature-text", {
+    scrollTrigger: ".feature-text",
+    opacity: 0,
+    x: -100,
+    duration: 1,
+    stagger: 0.3
+  });
+
+  gsap.from(".feature-img", {
+    scrollTrigger: ".feature-img",
+    opacity: 0,
+    x: 100,
+    duration: 1,
+    stagger: 0.3
+  });
+</script>
+
+</body>
+</html>
